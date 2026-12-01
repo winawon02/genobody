@@ -249,3 +249,26 @@ body { margin:0; }
   #geno-mom-page .geno-mom-location-button { min-height:44px; margin-top:26px; font-size:14px; }
   #geno-mom-page .geno-mom-location-map { min-height:300px; }
 }
+
+/* Location: operating hours and reservation information */
+#geno-mom-page .geno-mom-location-info .geno-mom-hours { margin-top:12px; }
+#geno-mom-page .geno-mom-hours-table { border-top:1px solid var(--line); }
+#geno-mom-page .geno-mom-hours-row { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:11px 0; border-bottom:1px solid var(--line); font-size:14px; }
+#geno-mom-page .geno-mom-hours-row > span { display:flex; align-items:center; flex-wrap:wrap; gap:6px; color:var(--ink); font-weight:500; }
+#geno-mom-page .geno-mom-hours-row > strong { color:var(--ink); font-size:17px; font-variant-numeric:tabular-nums; letter-spacing:-.035em; white-space:nowrap; }
+#geno-mom-page .geno-mom-hours-row--late > strong { color:#8a674a; }
+#geno-mom-page .geno-mom-hours-row small { display:inline-block; padding:2px 7px; border-radius:99px; background:#f1ebe4; color:#806044; font-size:10px; font-weight:600; line-height:1.5; white-space:nowrap; }
+#geno-mom-page .geno-mom-hours-row > .geno-mom-hours-closed { color:#77736e; font-size:14px; }
+#geno-mom-page .geno-mom-hours-director { margin:18px 0 16px; padding:16px 18px; border-left:2px solid var(--accent); border-radius:0 10px 10px 0; background:var(--cream); }
+#geno-mom-page .geno-mom-hours-director .geno-mom-hours-kicker { display:block; margin-bottom:5px; color:#806044; font-size:10px; font-weight:600; letter-spacing:.1em; line-height:1.4; }
+#geno-mom-page .geno-mom-hours-director > strong { display:block; margin-bottom:4px; color:var(--ink); font-size:15px; line-height:1.5; }
+#geno-mom-page .geno-mom-hours-director p { margin:0; color:#575756; font-size:13px; line-height:1.6; }
+#geno-mom-page .geno-mom-hours-notes { display:grid; gap:0; list-style:none; margin:0; padding:0; }
+#geno-mom-page .geno-mom-hours-notes li { display:grid; grid-template-columns:88px minmax(0,1fr); gap:10px; padding:9px 0; border-bottom:1px solid var(--line); font-size:12px; line-height:1.65; word-break:keep-all; }
+#geno-mom-page .geno-mom-hours-notes li > strong { color:var(--ink); font-size:12px; }
+#geno-mom-page .geno-mom-hours-notes li > span { color:#575756; overflow-wrap:break-word; }
+@media (max-width:700px) {
+  #geno-mom-page .geno-mom-hours-row > strong { font-size:16px; }
+  #geno-mom-page .geno-mom-hours-director { padding:14px 16px; }
+  #geno-mom-page .geno-mom-hours-notes li { grid-template-columns:82px minmax(0,1fr); gap:8px; }
+}
